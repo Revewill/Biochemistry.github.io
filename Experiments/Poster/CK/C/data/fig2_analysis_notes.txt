@@ -1,0 +1,14 @@
+Bradford: all eight standard readings fitted by linear regression with intercept.
+Predilution: F1/F2 = 100; F3 = 10. Plate factors: 2, 4, 8, 16.
+No additional factor is applied for dye addition; standards and samples are matched.
+Protein summaries include positive inverse estimates <=0.1 mg/mL and above the measured blank.
+Panel a displays inverse estimates within the standard concentration range.
+Panel b: mean +/- sample SD across included dilution estimates; points are individual dilutions.
+Panel b exploratory one-way ANOVA across F1/F2/F3: F(2, 8) = 7.297, p = 0.01572.
+Dilutions are not independent biological replicates.
+Panel c: measured absorbance decreases over 0-180 s; no smoothing or fitted overlay.
+Enzyme activity uses linear regression of all 13 retained readings per fraction.
+The resulting slope describes the full-window average rate, not the initial rate.
+Activity concentration = 1.3 * absorbance decrease/min * 1 mL / 0.01 mL.
+Panel d has no uncertainty bars because independent activity replicates were not supplied.
+Placeholder volumes: TRUE

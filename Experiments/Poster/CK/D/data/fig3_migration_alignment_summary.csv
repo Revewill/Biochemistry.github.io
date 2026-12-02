@@ -1,0 +1,5 @@
+"pair","pair_label","group","reference_id","reference_centroid_y_px","reference_roi_height_px","mean_sample_centroid_y_px","sample_sd_px","sample_range_px","mean_offset_px","mean_abs_offset_px","max_abs_offset_px","mean_abs_offset_as_reference_roi_fraction"
+"40 kDa: T8-T10 vs F3 band 2","~40 kDa: T8-T10 vs F3 band 2
+Range among T lanes: 4.5 px  |  mean absolute offset from F3: 8.5 px","Peak 1","F3_main_2",241.5,31,233,2.29128784747792,4.5,-8.5,8.5,11,0.274193548387097
+"65 kDa: T14-T16 vs F3 band 1","~65 kDa: T14-T16 vs F3 band 1
+Range among T lanes: 6.5 px  |  mean absolute offset from F3: 12.8 px","Peak 2","F3_main_1",118,30,130.833333333333,3.40342964277702,6.5,12.8333333333333,12.8333333333333,15.5,0.427777777777778

@@ -1,0 +1,2 @@
+"test","response","groups","df1","df2","statistic_F","p_value","significance","note"
+"One-way ANOVA","Original protein concentration (mg/mL)","F1, F2, F3",2,8,7.29744105459368,0.0157151897487903,"*","Exploratory overall comparison across included dilution estimates."

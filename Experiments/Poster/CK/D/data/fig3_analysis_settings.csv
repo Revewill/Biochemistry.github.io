@@ -1,0 +1,2 @@
+"intercept","slope_per_pixel","R_squared","response","predictor","displayed_MW_method","background_method","integration","displayed_signal_metric","signal_metric_caveat"
+2.14063583498187,-0.00198549141992525,0.955082645241743,"log10(MW_kDa)","gel Y coordinate in pixels","Adjacent-marker log-linear interpolation","95th percentile of lane gray values","Trapezoidal; supplied band ROI vertical bounds","Selected band area / total lane signal area (%)","Relative lane-signal fraction; not loading-control-normalized absolute abundance"

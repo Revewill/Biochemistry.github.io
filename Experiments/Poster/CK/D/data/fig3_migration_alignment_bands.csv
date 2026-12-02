@@ -1,0 +1,17 @@
+"pair","pair_label","lane","role","roi_top","roi_bottom","centroid_y","reference_y","delta_y"
+"40 kDa: T8-T10 vs F3 band 2","~40 kDa: T8-T10 vs F3 band 2
+Range among T lanes: 4.5 px  |  mean absolute offset from F3: 8.5 px","F3","F3 reference",226,256,241.5,241.5,0
+"40 kDa: T8-T10 vs F3 band 2","~40 kDa: T8-T10 vs F3 band 2
+Range among T lanes: 4.5 px  |  mean absolute offset from F3: 8.5 px","T8","Peak 1",218,248,233.5,241.5,-8
+"40 kDa: T8-T10 vs F3 band 2","~40 kDa: T8-T10 vs F3 band 2
+Range among T lanes: 4.5 px  |  mean absolute offset from F3: 8.5 px","T9","Peak 1",218,242,230.5,241.5,-11
+"40 kDa: T8-T10 vs F3 band 2","~40 kDa: T8-T10 vs F3 band 2
+Range among T lanes: 4.5 px  |  mean absolute offset from F3: 8.5 px","T10","Peak 1",224,245,235,241.5,-6.5
+"65 kDa: T14-T16 vs F3 band 1","~65 kDa: T14-T16 vs F3 band 1
+Range among T lanes: 6.5 px  |  mean absolute offset from F3: 12.8 px","F3","F3 reference",103,132,118,118,0
+"65 kDa: T14-T16 vs F3 band 1","~65 kDa: T14-T16 vs F3 band 1
+Range among T lanes: 6.5 px  |  mean absolute offset from F3: 12.8 px","T14","Peak 2",114,139,127,118,9
+"65 kDa: T14-T16 vs F3 band 1","~65 kDa: T14-T16 vs F3 band 1
+Range among T lanes: 6.5 px  |  mean absolute offset from F3: 12.8 px","T15","Peak 2",119,147,133.5,118,15.5
+"65 kDa: T14-T16 vs F3 band 1","~65 kDa: T14-T16 vs F3 band 1
+Range among T lanes: 6.5 px  |  mean absolute offset from F3: 12.8 px","T16","Peak 2",124,139,132,118,14

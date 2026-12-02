@@ -1,0 +1,3 @@
+"peak","volume_original_ml","volume_from_elution_start_ml","uv_raw_mAU","uv_analysis_mAU","uv_display_mAU","programmed_buffer_B_percent"
+"Peak 1",33.3,6.9197,31.19,31.19,31.1744426190476,27.411585
+"Peak 2",39.4683333333333,13.0880333333333,15.33,15.33,15.3207965759637,51.8298961904762

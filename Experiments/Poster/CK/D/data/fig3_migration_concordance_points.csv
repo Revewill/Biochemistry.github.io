@@ -1,0 +1,7 @@
+"pair","group","lane","reference_id","reference_y","sample_y","delta_y","y_base","offset","y_plot"
+"F3 band 2 -> T8-T10 (~40 kDa)","Peak 1","T8","F3_main_2",241.5,233.5,-8,2,-0.13,1.87
+"F3 band 2 -> T8-T10 (~40 kDa)","Peak 1","T9","F3_main_2",241.5,230.5,-11,2,0,2
+"F3 band 2 -> T8-T10 (~40 kDa)","Peak 1","T10","F3_main_2",241.5,235,-6.5,2,0.13,2.13
+"F3 band 1 -> T14-T16 (~65 kDa)","Peak 2","T14","F3_main_1",118,127,9,1,-0.13,0.87
+"F3 band 1 -> T14-T16 (~65 kDa)","Peak 2","T15","F3_main_1",118,133.5,15.5,1,0,1
+"F3 band 1 -> T14-T16 (~65 kDa)","Peak 2","T16","F3_main_1",118,132,14,1,0.13,1.13
