@@ -11,4 +11,4 @@ Enzyme activity uses linear regression of all 13 retained readings per fraction.
 The resulting slope describes the full-window average rate, not the initial rate.
 Activity concentration = 1.3 * absorbance decrease/min * 1 mL / 0.01 mL.
 Panel d has no uncertainty bars because independent activity replicates were not supplied.
-Placeholder volumes: TRUE
+Placeholder volumes: FALSE

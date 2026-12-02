@@ -21,7 +21,7 @@ main <- function() {
   dir.create(DATA, recursive = TRUE, showWarnings = FALSE)
   dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 
-  VOLUMES_ARE_PLACEHOLDERS <- TRUE
+  VOLUMES_ARE_PLACEHOLDERS <- FALSE
 
   SAMPLES <- c("F1", "F2", "F3")
   PRE_DILUTION <- c(F1 = 100, F2 = 100, F3 = 10)
