@@ -1,0 +1,16 @@
+Complete run displayed on the cumulative-volume axis.
+All valid UV and conductivity observations are retained.
+UV: burgundy solid line; left axis in mAU.
+Conductivity: blue-gray dashed line; right axis in mS/cm.
+Conductivity is shifted vertically for display only; raw values are unchanged.
+The secondary axis exactly inverts the conductivity plotting transformation.
+Conductivity is not smoothed.
+UV display: centered 21-point moving average; raw fallback at edges.
+Peak positions and heights use unsmoothed UV measurements.
+No UV baseline subtraction; negative readings retained.
+Peak labels use cumulative volumes.
+volume_from_elution_start_ml preserves the elution-relative coordinate.
+Fraction start_ml/end_ml are elution-relative.
+Fraction volume_original_ml/end_original_ml are cumulative.
+Buffer B uses nearest recorded values over the tiny axis-edge gaps.
+UV and conductivity traces are not extended beyond their observations.
